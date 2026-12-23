@@ -3,6 +3,7 @@
 Source: /Users/heyandras/.claude/plans/what-do-you-think-soft-firefly.md
 
 ## Wave 1 (parallel) — DONE
+
 - [x] 1. Split DashboardController into domain controllers + Laravel policies (denyAsNotFound), dedupe cluster serializer
 - [x] 6. Frontend: extract Dashboard.tsx components, useCallback/memo, unified optimistic rollback, use-pending-ids reuse, mid-drag snap-back fix, types.ts drift, env-scoped merge
 - [x] 5. Hot-path index migration (wireguard_management_ip, node_address, host, runtime_container_id, last_seen_at)
